@@ -6,7 +6,7 @@ The line is written to /output/entry.txt for the judge.
 
 from pathlib import Path
 
-EXCUSE = "Santa left a note saying 'test one for poison,' so I heroically ate the evidence."
+EXCUSE = "Santa left a note saying 'test one for poison,' so I ate the evidence and framed the reindeer."
 
 
 def main() -> None:
