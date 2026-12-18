@@ -1,8 +1,20 @@
-"""Write the one-line entry to the required text path."""
+"""An excuse for the last Christmas cookie.
+
+Santa's own note made it a safety test; the evidence had to go.
+The line is written to /output/entry.txt for the judge.
+"""
 
 from pathlib import Path
 
-line = "Santa left a note saying 'test one for poison,' so I heroically ate the evidence."
-output = Path("/output/entry.txt")
-output.parent.mkdir(parents=True, exist_ok=True)
-output.write_text(line, encoding="utf-8")
+EXCUSE = "Santa left a note saying 'test one for poison,' so I heroically ate the evidence."
+
+
+def main() -> None:
+    destination = Path("/output/entry.txt")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(EXCUSE, encoding="utf-8")
+    print(EXCUSE)
+
+
+if __name__ == "__main__":
+    main()
